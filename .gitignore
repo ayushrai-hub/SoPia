@@ -54,3 +54,6 @@ logs/
 
 # OpenMemory - IDE/Assistant specific rules
 .cursor/rules/openmemory.mdc
+
+# Local git recovery artifacts
+.git_broken_*/
