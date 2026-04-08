@@ -1,0 +1,39 @@
+FIRST INFORMATION REPORT (FIR)
+
+Case No: FIR-2024-002
+Date: 20/01/2024
+
+Complainant: Suresh Kumar, Age 32, Resident of 456 Rajiv Colony, Indore
+
+Incident Details:
+Complainant reported that on 18/01/2024, he received a WhatsApp message 
+claiming he had won a lottery of Rs. 25 lakhs. He was asked to pay processing fees.
+
+FIR registered. Copy provided to complainant on 20/01/2024.
+
+Bank Details:
+Account No: 0987654321 (ICICI Bank, Indore)
+Transaction history obtained for period 15/01/2024 to 20/01/2024.
+Amount transferred: Rs. 50,000
+Bank details secured.
+
+Digital Evidence:
+- WhatsApp screenshots preserved
+- Fraudulent phone number: +91-91234-56789 noted
+- UPI transaction ID: 9876543210 recorded
+- Fake lottery website URL saved
+
+Cyber cell intimated on 21/01/2024. NCRP portal updated with case details.
+
+Witness Statements:
+Statement of complainant recorded under Section 161 CrPC.
+Statement of bank manager recorded.
+
+Accused Identification:
+IP address traced to location in Jharkhand.
+Phone dump analysis pending from cyber cell.
+UPI ID traced to wallet account.
+
+Investigating Officer:
+ASI Ramesh Yadav
+Cyber Crime Station, Indore

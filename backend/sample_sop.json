@@ -1,0 +1,74 @@
+[
+  {
+    "step_id": "OF-01",
+    "case_type": "online_fraud",
+    "step_description": "FIR registered and copy provided to complainant",
+    "embedding_phrases": ["FIR registered", "प्राथमिकी दर्ज", "FIR दर्ज", "copy provided to complainant", "शिकायतकर्ता को प्रति प्रदान"],
+    "done_threshold": 0.75,
+    "partial_threshold": 0.50,
+    "gap_message": "FIR registration not documented or copy not provided to complainant",
+    "suggestion": "Ensure FIR is registered and copy is handed over to complainant with acknowledgment",
+    "flag_triggers": ["FIR not registered", "no copy given"],
+    "priority": 1
+  },
+  {
+    "step_id": "OF-02",
+    "case_type": "online_fraud",
+    "step_description": "Bank details secured and transaction history obtained",
+    "embedding_phrases": ["bank details secured", "transaction history obtained", "बैंक विवरण सुरक्षित", "लेनदेन इतिहास प्राप्त"],
+    "done_threshold": 0.75,
+    "partial_threshold": 0.50,
+    "gap_message": "Bank account details or transaction history not documented",
+    "suggestion": "Contact bank to secure account details and obtain complete transaction history",
+    "flag_triggers": ["bank details not found", "no transaction history"],
+    "priority": 2
+  },
+  {
+    "step_id": "OF-03",
+    "case_type": "online_fraud",
+    "step_description": "Digital evidence preserved (screenshots, URLs, phone numbers)",
+    "embedding_phrases": ["screenshots preserved", "URL recorded", "phone numbers noted", "digital evidence", "डिजिटल साक्ष्य"],
+    "done_threshold": 0.75,
+    "partial_threshold": 0.50,
+    "gap_message": "Digital evidence not properly preserved or documented",
+    "suggestion": "Collect and preserve all screenshots, URLs, phone numbers, and digital trails",
+    "flag_triggers": ["no screenshots", "evidence deleted"],
+    "priority": 3
+  },
+  {
+    "step_id": "OF-04",
+    "case_type": "online_fraud",
+    "step_description": "Cyber cell intimation sent",
+    "embedding_phrases": ["cyber cell intimated", "cyber cell informed", "साइबर सेल को सूचना", "NCRP portal updated"],
+    "done_threshold": 0.75,
+    "partial_threshold": 0.50,
+    "gap_message": "Cyber cell not intimated or NCRP portal not updated",
+    "suggestion": "Immediately intimate cyber cell and update NCRP portal with case details",
+    "flag_triggers": ["cyber cell not informed", "NCRP not updated"],
+    "priority": 4
+  },
+  {
+    "step_id": "OF-05",
+    "case_type": "online_fraud",
+    "step_description": "Witness statements recorded",
+    "embedding_phrases": ["witness statement recorded", "गवाह बयान दर्ज", "statement under section 161", "161 CrPC"],
+    "done_threshold": 0.75,
+    "partial_threshold": 0.50,
+    "gap_message": "Witness statements not recorded",
+    "suggestion": "Record statements of all relevant witnesses under Section 161 CrPC",
+    "flag_triggers": ["no witnesses", "statements not taken"],
+    "priority": 5
+  },
+  {
+    "step_id": "OF-06",
+    "case_type": "online_fraud",
+    "step_description": "Accused identification attempted through IP/phone dump",
+    "embedding_phrases": ["IP address traced", "phone dump analyzed", " accused identified", "आरोपी की पहचान"],
+    "done_threshold": 0.75,
+    "partial_threshold": 0.50,
+    "gap_message": "No attempt made to identify accused through technical means",
+    "suggestion": "Request IP logs and phone dump analysis to identify accused",
+    "flag_triggers": ["accused not identified", "no technical analysis"],
+    "priority": 6
+  }
+]
